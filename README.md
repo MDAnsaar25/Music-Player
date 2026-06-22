@@ -20,8 +20,7 @@ A responsive, lightweight music player for playing local audio tracks with a cle
 ├── index.html       # Main HTML file
 ├── style.css        # Styling and responsive layout
 ├── script.js        # Player logic and controls
-├── /assets          # Album art and icons
-└── /songs           # Place your .mp3 files herejavascript
+
 ## Getting Started
 
 ### 1. Clone the repo
